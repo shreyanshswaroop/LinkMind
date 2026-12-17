@@ -96,7 +96,7 @@ def error_fallback(error):
 
 def render_sidebar():
     with st.sidebar:
-        st.markdown('<div class="lm-sidebar-title"><span>✳</span> LinkMind</div>', unsafe_allow_html=True)
+        st.markdown('<div class="lm-sidebar-title"><span>✳</span> Workspace</div>', unsafe_allow_html=True)
         if st.button("＋  New chat", type="primary", use_container_width=True):
             new_chat()
             st.rerun()
@@ -113,7 +113,7 @@ def render_sidebar():
 
 def render_welcome():
     st.markdown(
-        '<div class="lm-welcome"><h1><span>✳</span> Let’s explore</h1></div>',
+        '<div class="lm-welcome"><h1><span>✳</span> LinkMind</h1></div>',
         unsafe_allow_html=True,
     )
     with st.form("welcome_composer", clear_on_submit=True):

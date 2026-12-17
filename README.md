@@ -19,20 +19,13 @@ https://github.com/user-attachments/assets/45a7eabe-9827-42c5-9c03-1f348b2815e7
 
 The agent chooses when to use its three tools: `Search`, `OpenLink`, and `DBSearch`. It may also answer directly. The app asks it to cite sources when available, but citations are not guaranteed.
 
-## How it works
+## Architecture
 
-```text
-Question in Streamlit
-        ↓
-LangChain agent using a configured chat model
-        ├── Search → DuckDuckGo results → open up to 8 pages
-        ├── OpenLink → extract text → split and embed → FAISS
-        └── DBSearch → retrieve similar saved text chunks
-        ↓
-Answer shown in Streamlit
-```
+LinkMind combines Streamlit's chat interface with a LangChain agent. The agent can answer directly or use web search, webpage extraction, and FAISS retrieval before producing a response.
 
-Chat history is tracked by a session thread ID. The FAISS index and agent checkpoint are held in memory; they are not saved to disk.
+![LinkMind architecture diagram](assets/linkmind-architecture.png)
+
+Chat history, the FAISS index, and agent checkpoints are held in memory; they are not saved to disk.
 
 ## Project structure
 
@@ -87,4 +80,3 @@ Open the local URL printed in the terminal, usually `http://localhost:8501`. The
 ## Attribution
 
 Source project: [cricsion/LinkMind](https://github.com/cricsion/LinkMind). This local version's configuration and documentation were updated for Shreyansh.
-# LinkMind
