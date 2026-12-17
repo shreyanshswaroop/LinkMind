@@ -76,7 +76,3 @@ Open the local URL printed in the terminal, usually `http://localhost:8501`. The
 - The chat and FAISS index are in memory and do not persist after the app process ends.
 - Search results and page extraction depend on external sites being available.
 - `Thought for N seconds` reports elapsed response time; it does not expose the model's reasoning.
-
-## Attribution
-
-Source project: [cricsion/LinkMind](https://github.com/cricsion/LinkMind). This local version's configuration and documentation were updated for Shreyansh.
