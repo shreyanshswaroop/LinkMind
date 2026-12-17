@@ -2,6 +2,14 @@
 
 LinkMind is a Streamlit chat app that can answer questions using an AI agent, web search, webpage extraction, and search over text collected during the current session.
 
+
+## Project Demo
+https://github.com/user-attachments/assets/45a7eabe-9827-42c5-9c03-1f348b2815e7
+
+
+
+
+
 ## What it does
 
 - **Chat:** Ask questions in a browser, start new chats, and switch between conversations from the sidebar during the same session.
